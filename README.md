@@ -4,7 +4,7 @@ Traducción no oficial al español de España de **Wild Arms XF** (PSP, ULES-010
 
 Versión del parche: **v1.0** (versión preliminar) · Fecha: 2026-12-29
 
-![Antes y después](capturas/comparativa.png)
+![Antes y después]<img width="980" height="880" alt="comparativa" src="https://github.com/user-attachments/assets/1baa356a-5602-4952-beed-023600da584f" />
 
 ## Qué incluye
 
